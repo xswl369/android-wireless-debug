@@ -1,0 +1,19 @@
+# Gradle
+.gradle/
+build/
+*/build/
+captures/
+local.properties
+version.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# 密钥与诊断（请勿提交）
+*.jks
+*.keystore
+pip_diag.txt
+setup_diag.txt

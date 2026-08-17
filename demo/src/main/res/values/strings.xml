@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">无线调试助手</string>
+
+    <!-- 自动配对引导 -->
+    <string name="guide_title">首次使用：需要完成无线调试配对</string>
+    <string name="guide_step1">第一步：开启开发者模式\n打开「设置 → 关于手机 → 版本号」，连续点击「版本号」7 次，看到「已进入开发者模式」提示即可</string>
+    <string name="guide_step2">第二步：开启无线调试\n打开「设置 → 开发者选项 → 无线调试」，打开开关</string>
+    <string name="guide_step3">第三步：打开配对页面即可自动匹配\n打开「无线调试 → 使用配对码配对设备」页面，App 会自动识别 6 位配对码与配对端口并自动完成配对，无需手动输入，配对成功自动回到 App</string>
+    <string name="guide_pair_btn">配对</string>
+    <string name="guide_pair_code_hint">输入6位配对码</string>
+    <string name="guide_pair_code_wrong">配对码为6位数字</string>
+    <string name="guide_pair_open_wifi">请点击「去开启无线调试」打开无线调试开关</string>
+    <string name="guide_go_open">去开启无线调试</string>
+    <string name="guide_go_open_countdown">去开启无线调试（%1$d 秒）</string>
+    <string name="guide_read_tip">请先仔细阅读以上说明，倒计时结束后方可点击「去开启无线调试」；未完成配对前无法进入软件</string>
+
+    <!-- 配对状态 -->
+    <string name="wireless_pair_fail">配对失败：</string>
+    <string name="wireless_pair_no_port">未发现配对端口：请先打开「无线调试 → 使用配对码配对设备」页面</string>
+    <string name="wireless_pair_port_hint">自动检测失败时手动填写</string>
+    <string name="wireless_pair_success">配对成功，正在连接手机</string>
+    <string name="wireless_pair_working">正在配对…</string>
+
+    <!-- 配对 PIP 界面 -->
+    <string name="pair_auto_found">已识别配对码 %1$s，正在自动配对…</string>
+    <string name="pair_auto_manual">未能自动识别，可在下方手动输入配对码</string>
+    <string name="pair_auto_watch">正在等待配对：请打开「无线调试 → 使用配对码配对设备」页面，将自动读取配对码</string>
+    <string name="pair_close">关闭</string>
+    <string name="pair_copy_diag">复制诊断</string>
+    <string name="pair_diag_copied">诊断已复制，请粘贴发送给开发者</string>
+    <string name="pair_overlay_title">配对状态</string>
+    <string name="pair_timeout_close">配对超时，已自动关闭</string>
+
+    <!-- 重新配对 -->
+    <string name="repair_title">配对授权已失效</string>
+    <string name="repair_msg">手机端的配对授权已失效或被撤销，需重新配对才能继续控制手机。点击「立即配对」，允许屏幕录制后停留在「无线调试 → 使用配对码配对设备」页面，其余自动完成。</string>
+    <string name="repair_now">立即配对</string>
+
+    <string name="cancel">取消</string>
+    <string name="close">关闭</string>
+    <string name="copied">已复制</string>
+    <string name="edit">编辑</string>
+    <string name="send">发送</string>
+    <string name="status_active">● 已激活</string>
+    <string name="status_inactive">○ 未激活</string>
+</resources>

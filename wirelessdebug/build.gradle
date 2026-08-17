@@ -1,0 +1,30 @@
+plugins {
+    id 'com.android.library'
+}
+
+android {
+    namespace 'com.wirelessdebug'
+    compileSdk 34
+
+    defaultConfig {
+        minSdk 24
+        consumerProguardFiles 'proguard-rules.pro'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+        encoding 'UTF-8'
+    }
+}
+
+dependencies {
+    api 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'org.conscrypt:conscrypt-android:2.5.2'
+    implementation('com.github.adaptech-cz:Tesseract4Android:4.8.0') {
+        exclude group: 'com.github.adaptech-cz.Tesseract4Android', module: 'tesseract4android-openmp'
+    }
+    implementation files('libs/shizuku-api-12.2.0.aar')
+    implementation files('libs/shizuku-provider-12.2.0.aar')
+    implementation files('libs/shizuku-aidl-12.2.0.aar')
+    implementation files('libs/shizuku-shared-12.2.0.aar')
+}
